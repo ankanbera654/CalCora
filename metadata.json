@@ -1,0 +1,6 @@
+{
+  "name": "CalCora",
+  "description": "A personalized all-in-one calculator Android app with normal, scientific, unit conversion, health, date, financial, and mathematical tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
